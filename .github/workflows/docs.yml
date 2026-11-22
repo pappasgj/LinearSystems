@@ -1,0 +1,48 @@
+name: API docs
+
+# Builds the API documentation with doc-gen4 and deploys it to GitHub Pages. It runs on pushes
+# to main and on demand, but only when the repository variable PAGES_ENABLED is "true" (set it
+# after turning on Pages with source "GitHub Actions"). doc-gen4 also documents every imported
+# module, Mathlib included (over 1 GB), so the build is long and memory-hungry; tools/trim_docs.py
+# then keeps only this project's pages and points every dependency link at the official Mathlib
+# docs (which follow Mathlib master, so a few links may drift from the pinned revision).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  docs:
+    if: vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+      - name: Build the docs
+        working-directory: docbuild
+        # doc-gen4 is pinned by docbuild/lake-manifest.json (update it with
+        # `MATHLIB_NO_CACHE_ON_UPDATE=1 lake update doc-gen4` when the toolchain changes).
+        run: lake build LinearSystems:docs LinearSystemsBook:docs
+      - name: Keep only this project's pages
+        run: |
+          python3 tools/trim_docs.py docbuild/.lake/build/doc
+          python3 tools/trim_docs.py docbuild/.lake/build/doc --check
+          du -sh docbuild/.lake/build/doc
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docbuild/.lake/build/doc
+      - id: deploy
+        uses: actions/deploy-pages@v4

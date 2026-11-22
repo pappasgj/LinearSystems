@@ -1,0 +1,28 @@
+name: Bug
+description: The project fails to build, a tool fails, or the library misbehaves as a dependency.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran and the error you got (paste the output).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release tag or commit of this repository, and your Lean version (`lean --version`).
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system

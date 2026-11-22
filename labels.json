@@ -1,0 +1,4671 @@
+[
+ {
+  "label": "l01:pro:consequences",
+  "chapter": 1,
+  "kind": "proposition",
+  "number": "1.1",
+  "title": "First consequences of the axioms"
+ },
+ {
+  "label": "l01:ex:Rn",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.1",
+  "title": "$\\mathbb{R}^n$"
+ },
+ {
+  "label": "l01:ex:matrices",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.2",
+  "title": "Square matrices"
+ },
+ {
+  "label": "l01:ex:poly",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.4",
+  "title": "Polynomials of bounded degree"
+ },
+ {
+  "label": "l01:ex:cont",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.5",
+  "title": "Continuous functions"
+ },
+ {
+  "label": "l01:ex:ode",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.6",
+  "title": "Solutions of a linear ODE"
+ },
+ {
+  "label": "l01:ex:nonexamples",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.7",
+  "title": "Non-examples"
+ },
+ {
+  "label": "l01:thm:subspace",
+  "chapter": 1,
+  "kind": "theorem",
+  "number": "1.1",
+  "title": "Subspace test"
+ },
+ {
+  "label": "l01:ex:subR2",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.8",
+  "title": "Subspaces of $\\mathbb{R}^2$"
+ },
+ {
+  "label": "l01:ex:subpoly",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.9",
+  "title": "Polynomials"
+ },
+ {
+  "label": "l01:ex:subsmooth",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.10",
+  "title": "Smooth inside continuous"
+ },
+ {
+  "label": "l01:ex:workedsub",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.11",
+  "title": "A worked subspace test in $\\mathbb{R}^3$"
+ },
+ {
+  "label": "l01:pro:sumint",
+  "chapter": 1,
+  "kind": "proposition",
+  "number": "1.2",
+  "title": "Sums and intersections"
+ },
+ {
+  "label": "l01:ex:union",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.12",
+  "title": "Union failure"
+ },
+ {
+  "label": "l01:ex:liR3",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.13",
+  "title": "Testing independence in $\\mathbb{R}^3$"
+ },
+ {
+  "label": "l01:ex:lifun",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.14",
+  "title": "Independence of functions"
+ },
+ {
+  "label": "l01:ex:lipoly",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.15",
+  "title": "Independence in a polynomial space"
+ },
+ {
+  "label": "l01:pro:span",
+  "chapter": 1,
+  "kind": "proposition",
+  "number": "1.3",
+  "title": "The span is a subspace"
+ },
+ {
+  "label": "l01:lem:exchange",
+  "chapter": 1,
+  "kind": "lemma",
+  "number": "1.1",
+  "title": "Exchange lemma"
+ },
+ {
+  "label": "l01:cor:basis",
+  "chapter": 1,
+  "kind": "corollary",
+  "number": "1.1",
+  "title": "Spanning sets bound dimension"
+ },
+ {
+  "label": "l01:ex:dims",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.17",
+  "title": "Dimensions of familiar spaces"
+ },
+ {
+  "label": "l01:thm:dimsub",
+  "chapter": 1,
+  "kind": "theorem",
+  "number": "1.2",
+  "title": "Dimension of a subspace"
+ },
+ {
+  "label": "l01:pro:unique",
+  "chapter": 1,
+  "kind": "proposition",
+  "number": "1.4",
+  "title": "Unique representation"
+ },
+ {
+  "label": "l01:ex:polycoord",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.18",
+  "title": "Coordinates for polynomials"
+ },
+ {
+  "label": "l01:ex:standard",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.19",
+  "title": "Standard basis in $\\mathbb{R}^n$"
+ },
+ {
+  "label": "l01:ex:cobnum",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.20",
+  "title": "A complete change of basis computation"
+ },
+ {
+  "label": "l01:ex:normsRn",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.21",
+  "title": "Norms on $\\mathbb{R}^n$"
+ },
+ {
+  "label": "l01:ex:normsfun",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.22",
+  "title": "Norms on function spaces"
+ },
+ {
+  "label": "l01:ex:ipRn",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.23",
+  "title": "Euclidean inner product"
+ },
+ {
+  "label": "l01:ex:ipfun",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.24",
+  "title": "$L_2$ inner product on signals"
+ },
+ {
+  "label": "l01:thm:cs",
+  "chapter": 1,
+  "kind": "theorem",
+  "number": "1.3",
+  "title": "Cauchy–Schwarz inequality"
+ },
+ {
+  "label": "l01:pro:orthind",
+  "chapter": 1,
+  "kind": "proposition",
+  "number": "1.5",
+  "title": "Orthonormal vectors are independent"
+ },
+ {
+  "label": "l01:thm:gs",
+  "chapter": 1,
+  "kind": "theorem",
+  "number": "1.4",
+  "title": "Gram–Schmidt"
+ },
+ {
+  "label": "l01:ex:gs",
+  "chapter": 1,
+  "kind": "example",
+  "number": "1.25",
+  "title": "Gram–Schmidt, fully worked"
+ },
+ {
+  "label": "l02:pro:superposition",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.1",
+  "title": "Superposition"
+ },
+ {
+  "label": "l02:ex:matrix",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.1",
+  "title": "Matrices"
+ },
+ {
+  "label": "l02:ex:affine",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.2",
+  "title": "An affine map is not linear"
+ },
+ {
+  "label": "l02:ex:integral",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.3",
+  "title": "The integration functional"
+ },
+ {
+  "label": "l02:ex:diff",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.4",
+  "title": "The differentiation operator"
+ },
+ {
+  "label": "l02:ex:system",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.5",
+  "title": "Linear systems as linear maps"
+ },
+ {
+  "label": "l02:pro:composition",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.2",
+  "title": "Composition"
+ },
+ {
+  "label": "l02:pro:nullrange",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.3",
+  "title": "Fundamental subspaces"
+ },
+ {
+  "label": "l02:ex:nullrange3",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.6",
+  "title": "Null space and range of a matrix"
+ },
+ {
+  "label": "l02:ex:nullrangediff",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.7",
+  "title": "Null space and range of differentiation"
+ },
+ {
+  "label": "l02:thm:injective",
+  "chapter": 2,
+  "kind": "theorem",
+  "number": "2.1",
+  "title": "Injectivity test"
+ },
+ {
+  "label": "l02:ex:diffinjsurj",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.8",
+  "title": "Differentiation is neither injective nor surjective"
+ },
+ {
+  "label": "l02:lem:extend",
+  "chapter": 2,
+  "kind": "lemma",
+  "number": "2.1",
+  "title": "Extension to a basis"
+ },
+ {
+  "label": "l02:thm:ranknullity",
+  "chapter": 2,
+  "kind": "theorem",
+  "number": "2.2",
+  "title": "Rank–nullity"
+ },
+ {
+  "label": "l02:cor:ranknullity",
+  "chapter": 2,
+  "kind": "corollary",
+  "number": "2.1",
+  "title": "Consequences"
+ },
+ {
+  "label": "l02:thm:matrixrep",
+  "chapter": 2,
+  "kind": "theorem",
+  "number": "2.3",
+  "title": "Matrix representation"
+ },
+ {
+  "label": "l02:ex:diffmatrix",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.9",
+  "title": "Differentiation on polynomials of degree at most 1"
+ },
+ {
+  "label": "l02:ex:reflection",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.10",
+  "title": "A reflection in an adapted basis"
+ },
+ {
+  "label": "l02:pro:matprod",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.4",
+  "title": "Composition and products"
+ },
+ {
+  "label": "l02:thm:cob",
+  "chapter": 2,
+  "kind": "theorem",
+  "number": "2.4",
+  "title": "Change of bases"
+ },
+ {
+  "label": "l02:pro:rankinvariant",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.5",
+  "title": "Basis independence"
+ },
+ {
+  "label": "l02:ex:similarity",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.11",
+  "title": "Similarity transformation of the reflection"
+ },
+ {
+  "label": "l02:thm:fundamental",
+  "chapter": 2,
+  "kind": "theorem",
+  "number": "2.5",
+  "title": "Fundamental linear equation"
+ },
+ {
+  "label": "l02:ex:fundamental",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.12",
+  "title": "The three cases on one matrix"
+ },
+ {
+  "label": "l02:ex:control",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.13",
+  "title": "Steering the forward-Euler cart"
+ },
+ {
+  "label": "l02:ex:observ",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.14",
+  "title": "Which sensor makes the forward-Euler cart observable?"
+ },
+ {
+  "label": "l02:pro:opnormprops",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.6",
+  "title": "Operator norm properties"
+ },
+ {
+  "label": "l02:pro:infnorm",
+  "chapter": 2,
+  "kind": "proposition",
+  "number": "2.7",
+  "title": "The induced $\\infty$-norm"
+ },
+ {
+  "label": "l02:ex:opnorm",
+  "chapter": 2,
+  "kind": "example",
+  "number": "2.15",
+  "title": "Three norms of one matrix"
+ },
+ {
+  "label": "l03:ex:planar",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.1",
+  "title": "The two problems in the plane"
+ },
+ {
+  "label": "l03:pro:adjexists",
+  "chapter": 3,
+  "kind": "proposition",
+  "number": "3.1",
+  "title": "Existence and uniqueness"
+ },
+ {
+  "label": "l03:ex:adjmatrix",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.2",
+  "title": "Adjoint of a matrix"
+ },
+ {
+  "label": "l03:ex:adjweighted",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.3",
+  "title": "Adjoint with weighted inner products"
+ },
+ {
+  "label": "l03:ex:adjint",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.4",
+  "title": "Adjoint of an integral operator"
+ },
+ {
+  "label": "l03:pro:adjprops",
+  "chapter": 3,
+  "kind": "proposition",
+  "number": "3.2",
+  "title": "Properties of adjoints"
+ },
+ {
+  "label": "l03:pro:orthcomp",
+  "chapter": 3,
+  "kind": "proposition",
+  "number": "3.3",
+  "title": "Properties of the complement"
+ },
+ {
+  "label": "l03:thm:fsd",
+  "chapter": 3,
+  "kind": "theorem",
+  "number": "3.1",
+  "title": "Fundamental subspace decomposition"
+ },
+ {
+  "label": "l03:ex:foursub",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.5",
+  "title": "Four subspaces of a $2\\times3$ matrix"
+ },
+ {
+  "label": "l03:cor:rank",
+  "chapter": 3,
+  "kind": "corollary",
+  "number": "3.1",
+  "title": "Ranks of $\\mathcal A$, $\\mathcal A^*$, $\\mathcal A\\mathcal A^*$, $\\mathcal A^*\\mathcal A$"
+ },
+ {
+  "label": "l03:thm:minnorm",
+  "chapter": 3,
+  "kind": "theorem",
+  "number": "3.2",
+  "title": "Minimum-norm solution"
+ },
+ {
+  "label": "l03:cor:rightinv",
+  "chapter": 3,
+  "kind": "corollary",
+  "number": "3.2",
+  "title": "Right inverse"
+ },
+ {
+  "label": "l03:ex:minnormnum",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.6",
+  "title": "Minimum-norm solution, worked"
+ },
+ {
+  "label": "l03:ex:minenergy",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.7",
+  "title": "Minimum-energy control of a cart"
+ },
+ {
+  "label": "l03:thm:proj",
+  "chapter": 3,
+  "kind": "theorem",
+  "number": "3.3",
+  "title": "Orthogonal projection"
+ },
+ {
+  "label": "l03:thm:ls",
+  "chapter": 3,
+  "kind": "theorem",
+  "number": "3.4",
+  "title": "Least-squares solution"
+ },
+ {
+  "label": "l03:cor:leftinv",
+  "chapter": 3,
+  "kind": "corollary",
+  "number": "3.3",
+  "title": "Left inverse and projection matrix"
+ },
+ {
+  "label": "l03:ex:linefit",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.8",
+  "title": "Fitting a line to data"
+ },
+ {
+  "label": "l03:ex:lsfun",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.9",
+  "title": "Best linear approximation of $t^2$"
+ },
+ {
+  "label": "l03:ex:sysid",
+  "chapter": 3,
+  "kind": "example",
+  "number": "3.10",
+  "title": "Identifying a first-order system"
+ },
+ {
+  "label": "l04:ex:invtrivial",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.1",
+  "title": "Trivial and structural invariant subspaces"
+ },
+ {
+  "label": "l04:ex:invplane",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.2",
+  "title": "An invariant plane in $\\mathbb{R}^3$"
+ },
+ {
+  "label": "l04:thm:blocktri",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.1",
+  "title": "Invariant subspaces and block triangular form"
+ },
+ {
+  "label": "l04:thm:blockdiag",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.2",
+  "title": "Complementary invariant subspaces"
+ },
+ {
+  "label": "l04:ex:invcomplement",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.3",
+  "title": "Triangular versus diagonal"
+ },
+ {
+  "label": "l04:pro:charpoly",
+  "chapter": 4,
+  "kind": "proposition",
+  "number": "4.1",
+  "title": "Characteristic polynomial"
+ },
+ {
+  "label": "l04:ex:quick",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.4",
+  "title": "A complete eigenvalue computation"
+ },
+ {
+  "label": "l04:ex:rotation",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.5",
+  "title": "Rotation: complex eigenvalues"
+ },
+ {
+  "label": "l04:lem:triangular",
+  "chapter": 4,
+  "kind": "lemma",
+  "number": "4.1",
+  "title": "Eigenvalues of a triangular matrix"
+ },
+ {
+  "label": "l04:thm:distinct",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.3",
+  "title": "Distinct eigenvalues"
+ },
+ {
+  "label": "l04:cor:eigbasis",
+  "chapter": 4,
+  "kind": "corollary",
+  "number": "4.1",
+  "title": "An eigenbasis from distinct eigenvalues"
+ },
+ {
+  "label": "l04:thm:diag",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.4",
+  "title": "Diagonalization"
+ },
+ {
+  "label": "l04:ex:diag2",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.6",
+  "title": "Diagonalizing the $2\\times 2$ example"
+ },
+ {
+  "label": "l04:ex:identity",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.7",
+  "title": "Repeated eigenvalues, still diagonalizable"
+ },
+ {
+  "label": "l04:ex:twocases",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.8",
+  "title": "The two $2\\times 2$ cases"
+ },
+ {
+  "label": "l04:thm:multbound",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.5",
+  "title": "Multiplicity bounds"
+ },
+ {
+  "label": "l04:thm:diagcrit",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.6",
+  "title": "Diagonalizability criterion"
+ },
+ {
+  "label": "l04:thm:schur",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.7",
+  "title": "Schur triangularization"
+ },
+ {
+  "label": "l04:ex:schur",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.9",
+  "title": "An orthogonal triangularization"
+ },
+ {
+  "label": "l04:lem:powers",
+  "chapter": 4,
+  "kind": "lemma",
+  "number": "4.2",
+  "title": "Null spaces of powers"
+ },
+ {
+  "label": "l04:lem:chain",
+  "chapter": 4,
+  "kind": "lemma",
+  "number": "4.3",
+  "title": "Jordan chains are independent and invariant"
+ },
+ {
+  "label": "l04:ex:jordan2",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.10",
+  "title": "The smallest Jordan block"
+ },
+ {
+  "label": "l04:thm:jordan",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.8",
+  "title": "Jordan canonical form"
+ },
+ {
+  "label": "l04:ex:jordan4",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.11",
+  "title": "Reading off multiplicities from a Jordan form"
+ },
+ {
+  "label": "l04:thm:gendecomp",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.9",
+  "title": "Generalized eigenspace decomposition"
+ },
+ {
+  "label": "l04:thm:nilpotent",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.10",
+  "title": "Chain bases for nilpotent maps"
+ },
+ {
+  "label": "l04:ex:jordan3",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.12",
+  "title": "A $3\\times 3$ Jordan basis, fully worked"
+ },
+ {
+  "label": "l04:thm:spectral",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.11",
+  "title": "Spectral theorem"
+ },
+ {
+  "label": "l04:ex:sym2",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.13",
+  "title": "A symmetric $2\\times 2$ matrix"
+ },
+ {
+  "label": "l04:ex:qforms",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.14",
+  "title": "Quadratic forms in the plane"
+ },
+ {
+  "label": "l04:pro:sympart",
+  "chapter": 4,
+  "kind": "proposition",
+  "number": "4.2",
+  "title": "Symmetric part"
+ },
+ {
+  "label": "l04:thm:pdtest",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.12",
+  "title": "Eigenvalue test for definiteness"
+ },
+ {
+  "label": "l04:ex:pd2",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.15",
+  "title": "Diagonalizing a quadratic form"
+ },
+ {
+  "label": "l04:ex:nonsym",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.16",
+  "title": "Why symmetry is required"
+ },
+ {
+  "label": "l04:thm:svd",
+  "chapter": 4,
+  "kind": "theorem",
+  "number": "4.13",
+  "title": "Singular value decomposition"
+ },
+ {
+  "label": "l04:ex:svd",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.17",
+  "title": "An SVD by hand"
+ },
+ {
+  "label": "l04:ex:svdrank1",
+  "chapter": 4,
+  "kind": "example",
+  "number": "4.18",
+  "title": "A rank-one SVD"
+ },
+ {
+  "label": "l04:pro:svdrank",
+  "chapter": 4,
+  "kind": "proposition",
+  "number": "4.3",
+  "title": "Rank and fundamental subspaces"
+ },
+ {
+  "label": "l04:pro:svdnorms",
+  "chapter": 4,
+  "kind": "proposition",
+  "number": "4.4",
+  "title": "Norms from singular values"
+ },
+ {
+  "label": "l05:ex:acc",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.1",
+  "title": "Adaptive cruise control"
+ },
+ {
+  "label": "l05:ex:battery",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.2",
+  "title": "A lithium-ion cell"
+ },
+ {
+  "label": "l05:ex:thermal",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.3",
+  "title": "Two server racks"
+ },
+ {
+  "label": "l05:ex:pk",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.4",
+  "title": "Two-compartment pharmacokinetics"
+ },
+ {
+  "label": "l05:ex:consensus",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.5",
+  "title": "A drone swarm rendezvous"
+ },
+ {
+  "label": "l05:ex:execution",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.6",
+  "title": "Executing a large order"
+ },
+ {
+  "label": "l05:thm:companion",
+  "chapter": 5,
+  "kind": "theorem",
+  "number": "5.1",
+  "title": "From input–output to state space"
+ },
+ {
+  "label": "l05:ex:thermalio",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.7",
+  "title": "The thermal model as an I/O model"
+ },
+ {
+  "label": "l05:ex:booster",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.8",
+  "title": "A landing booster"
+ },
+ {
+  "label": "l05:ex:gd",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.9",
+  "title": "Gradient descent on a quadratic"
+ },
+ {
+  "label": "l05:ex:heavyball",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.10",
+  "title": "The heavy-ball method"
+ },
+ {
+  "label": "l05:ex:pagerank",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.11",
+  "title": "Ranking web pages"
+ },
+ {
+  "label": "l05:thm:linearization",
+  "chapter": 5,
+  "kind": "theorem",
+  "number": "5.2",
+  "title": "Jacobian linearization"
+ },
+ {
+  "label": "l05:ex:quadrotor",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.12",
+  "title": "A quadrotor in hover"
+ },
+ {
+  "label": "l05:ex:sir",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.13",
+  "title": "An epidemic near the disease-free state"
+ },
+ {
+  "label": "l05:ex:unicycle",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.14",
+  "title": "A wheeled robot following a circle"
+ },
+ {
+  "label": "l05:ex:newton",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.15",
+  "title": "Newton's method"
+ },
+ {
+  "label": "l05:ex:dmd",
+  "chapter": 5,
+  "kind": "example",
+  "number": "5.16",
+  "title": "Fitting a recurrence to data"
+ },
+ {
+  "label": "l06:ex:accumulator",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.1",
+  "title": "An accumulator"
+ },
+ {
+  "label": "l06:pro:dtresponse",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.1",
+  "title": "Discrete-time response"
+ },
+ {
+  "label": "l06:ex:dtnumeric",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.2",
+  "title": "A two-state discrete-time system"
+ },
+ {
+  "label": "l06:ex:fir",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.3",
+  "title": "A finite impulse response filter"
+ },
+ {
+  "label": "l06:ex:ctscalar",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.4",
+  "title": "A first-order continuous-time system"
+ },
+ {
+  "label": "l06:ex:memoryless",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.5",
+  "title": "Memoryless systems"
+ },
+ {
+  "label": "l06:pro:linearity",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.2",
+  "title": "Linearity unpacked"
+ },
+ {
+  "label": "l06:thm:decomposition",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.1",
+  "title": "Zero-input and zero-state responses"
+ },
+ {
+  "label": "l06:ex:dtlinear",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.6",
+  "title": "The discrete-time model is linear"
+ },
+ {
+  "label": "l06:ex:dtdecomp",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.7",
+  "title": "Decomposing a response"
+ },
+ {
+  "label": "l06:ex:nonlinear",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.8",
+  "title": "Systems that are not linear"
+ },
+ {
+  "label": "l06:ex:ctlinear",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.9",
+  "title": "The scalar continuous-time model is linear"
+ },
+ {
+  "label": "l06:ex:dtti",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.10",
+  "title": "The discrete-time model is time-invariant"
+ },
+ {
+  "label": "l06:ex:timevarying",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.11",
+  "title": "Time-varying systems"
+ },
+ {
+  "label": "l06:ex:poly2",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.12",
+  "title": "Polynomials of $2\\times 2$ matrices"
+ },
+ {
+  "label": "l06:pro:polyalgebra",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.3",
+  "title": "Algebra of polynomials in $A$"
+ },
+ {
+  "label": "l06:pro:convergence",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.4",
+  "title": "Convergence of matrix power series"
+ },
+ {
+  "label": "l06:pro:expderivative",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.5",
+  "title": "Derivative of the matrix exponential"
+ },
+ {
+  "label": "l06:ex:expdiag",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.13",
+  "title": "Exponential of a diagonal matrix"
+ },
+ {
+  "label": "l06:ex:expnilpotent",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.14",
+  "title": "Exponential of a nilpotent matrix"
+ },
+ {
+  "label": "l06:ex:exprotation",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.15",
+  "title": "Exponential of a rotation generator"
+ },
+ {
+  "label": "l06:ex:exptriangular",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.16",
+  "title": "A $2\\times 2$ upper triangular exponential"
+ },
+ {
+  "label": "l06:pro:fprops",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.6",
+  "title": "First properties of $f(A)$"
+ },
+ {
+  "label": "l06:thm:similar",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.2",
+  "title": "Functions of similar matrices"
+ },
+ {
+  "label": "l06:lem:blockdiag",
+  "chapter": 6,
+  "kind": "lemma",
+  "number": "6.1",
+  "title": "Functions of block diagonal matrices"
+ },
+ {
+  "label": "l06:thm:diag",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.3",
+  "title": "Functions of diagonalizable matrices"
+ },
+ {
+  "label": "l06:thm:jordanblock",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.4",
+  "title": "Functions of Jordan blocks"
+ },
+ {
+  "label": "l06:thm:jordanfunction",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.5",
+  "title": "Functions via the Jordan form"
+ },
+ {
+  "label": "l06:ex:diag2exp",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.17",
+  "title": "A diagonalizable $2\\times 2$ exponential"
+ },
+ {
+  "label": "l06:ex:jordan2exp",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.18",
+  "title": "A Jordan block exponential"
+ },
+ {
+  "label": "l06:ex:complexexp",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.19",
+  "title": "Complex eigenvalues"
+ },
+ {
+  "label": "l06:ex:jordan3exp",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.20",
+  "title": "A $3\\times 3$ exponential with one Jordan block"
+ },
+ {
+  "label": "l06:ex:sqrt",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.21",
+  "title": "The square root of a positive definite matrix"
+ },
+ {
+  "label": "l06:thm:cayley",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.6",
+  "title": "Cayley–Hamilton"
+ },
+ {
+  "label": "l06:ex:cayleycheck",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.22",
+  "title": "Checking Cayley–Hamilton"
+ },
+ {
+  "label": "l06:cor:powers",
+  "chapter": 6,
+  "kind": "corollary",
+  "number": "6.1",
+  "title": "Powers of $A$"
+ },
+ {
+  "label": "l06:ex:fibonacci",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.23",
+  "title": "Reducing powers and inverting"
+ },
+ {
+  "label": "l06:pro:finitesum",
+  "chapter": 6,
+  "kind": "proposition",
+  "number": "6.7",
+  "title": "From infinite to finite sums"
+ },
+ {
+  "label": "l06:lem:hermite",
+  "chapter": 6,
+  "kind": "lemma",
+  "number": "6.2",
+  "title": "Hermite interpolation"
+ },
+ {
+  "label": "l06:thm:interp",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.7",
+  "title": "Spectral interpolating polynomial"
+ },
+ {
+  "label": "l06:cor:interpdistinct",
+  "chapter": 6,
+  "kind": "corollary",
+  "number": "6.2",
+  "title": "Distinct eigenvalues"
+ },
+ {
+  "label": "l06:ex:interp2",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.24",
+  "title": "Interpolation with distinct eigenvalues"
+ },
+ {
+  "label": "l06:ex:interprepeated",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.25",
+  "title": "Interpolation with a repeated eigenvalue"
+ },
+ {
+  "label": "l06:ex:interpcomplex",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.26",
+  "title": "Interpolation with complex eigenvalues"
+ },
+ {
+  "label": "l06:ex:interp3",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.27",
+  "title": "A $3\\times 3$ interpolation"
+ },
+ {
+  "label": "l06:thm:spectralmap",
+  "chapter": 6,
+  "kind": "theorem",
+  "number": "6.8",
+  "title": "Spectral mapping"
+ },
+ {
+  "label": "l06:cor:spectralmap",
+  "chapter": 6,
+  "kind": "corollary",
+  "number": "6.3",
+  "title": "Eigenvalues of powers and exponentials"
+ },
+ {
+  "label": "l06:ex:spectralmap",
+  "chapter": 6,
+  "kind": "example",
+  "number": "6.28",
+  "title": "Spectral mapping in action"
+ },
+ {
+  "label": "l07:thm:zi",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.1",
+  "title": "Solution of $\\dot x = Ax$"
+ },
+ {
+  "label": "l07:ex:zi2",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.1",
+  "title": "A stable second-order system"
+ },
+ {
+  "label": "l07:pro:modes",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.1",
+  "title": "Modes of the zero-input response"
+ },
+ {
+  "label": "l07:ex:msd",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.2",
+  "title": "Mass–spring–damper"
+ },
+ {
+  "label": "l07:thm:zit0",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.2",
+  "title": "Solution from an initial time $t_0$"
+ },
+ {
+  "label": "l07:pro:stm",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.2",
+  "title": "Properties of the state transition matrix"
+ },
+ {
+  "label": "l07:ex:backward",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.3",
+  "title": "Running the clock backwards"
+ },
+ {
+  "label": "l07:lem:realjordan",
+  "chapter": 7,
+  "kind": "lemma",
+  "number": "7.1",
+  "title": "Real Jordan form for a complex pair"
+ },
+ {
+  "label": "l07:ex:tanks",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.4",
+  "title": "Two tanks in cascade"
+ },
+ {
+  "label": "l07:ex:saddle",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.5",
+  "title": "A saddle"
+ },
+ {
+  "label": "l07:ex:pendulum",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.6",
+  "title": "The inverted pendulum"
+ },
+ {
+  "label": "l07:pro:polar",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.3",
+  "title": "Polar form of the complex case"
+ },
+ {
+  "label": "l07:ex:focus",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.7",
+  "title": "A stable focus"
+ },
+ {
+  "label": "l07:pro:tracedet",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.4",
+  "title": "Classification by trace and determinant"
+ },
+ {
+  "label": "l07:thm:forced",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.3",
+  "title": "Variation of constants"
+ },
+ {
+  "label": "l07:ex:step",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.8",
+  "title": "Step response of a second-order system"
+ },
+ {
+  "label": "l07:ex:motor",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.9",
+  "title": "Step response of a DC motor"
+ },
+ {
+  "label": "l07:ex:resonance",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.10",
+  "title": "Resonance"
+ },
+ {
+  "label": "l07:cor:forcedt0",
+  "chapter": 7,
+  "kind": "corollary",
+  "number": "7.1",
+  "title": "State response from an initial time $t_0$"
+ },
+ {
+  "label": "l07:thm:response",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.4",
+  "title": "Response of a continuous-time LTI system"
+ },
+ {
+  "label": "l07:ex:impulse",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.11",
+  "title": "Impulse response of the mass–spring–damper"
+ },
+ {
+  "label": "l07:ex:complete",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.12",
+  "title": "Complete response with feedthrough"
+ },
+ {
+  "label": "l07:pro:cob",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.5",
+  "title": "Change of state variables"
+ },
+ {
+  "label": "l07:ex:momentum",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.13",
+  "title": "Position–velocity versus position–momentum"
+ },
+ {
+  "label": "l07:thm:similarity",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.5",
+  "title": "Similarity invariance"
+ },
+ {
+  "label": "l07:pro:invariants",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.6",
+  "title": "Invariants of a change of state variables"
+ },
+ {
+  "label": "l07:ex:modal",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.14",
+  "title": "The modal form of a system"
+ },
+ {
+  "label": "l07:thm:sampled",
+  "chapter": 7,
+  "kind": "theorem",
+  "number": "7.6",
+  "title": "Sampled-data system"
+ },
+ {
+  "label": "l07:pro:Bd",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.7",
+  "title": "Computing $B_d$"
+ },
+ {
+  "label": "l07:ex:doubleint",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.15",
+  "title": "Sampling the cart"
+ },
+ {
+  "label": "l07:ex:sampledosc",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.16",
+  "title": "Sampling the harmonic oscillator"
+ },
+ {
+  "label": "l07:pro:sampledeig",
+  "chapter": 7,
+  "kind": "proposition",
+  "number": "7.8",
+  "title": "Eigenvalues under sampling"
+ },
+ {
+  "label": "l07:ex:sampledrc",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.17",
+  "title": "Sampling a first-order lag"
+ },
+ {
+  "label": "l07:ex:cruise",
+  "chapter": 7,
+  "kind": "example",
+  "number": "7.18",
+  "title": "Cruise control at one-second sampling"
+ },
+ {
+  "label": "l08:thm:dtresponse",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.1",
+  "title": "Response of a discrete-time LTV system"
+ },
+ {
+  "label": "l08:pro:dtstm",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.1",
+  "title": "Discrete-time transition matrix"
+ },
+ {
+  "label": "l08:ex:factorial",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.1",
+  "title": "A factorial transition matrix"
+ },
+ {
+  "label": "l08:ex:merge",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.2",
+  "title": "Trajectories that merge"
+ },
+ {
+  "label": "l08:ex:varsampling",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.3",
+  "title": "Sampling with a variable period"
+ },
+ {
+  "label": "l08:thm:commuting",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.2",
+  "title": "The commuting case"
+ },
+ {
+  "label": "l08:pro:commutingcases",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.2",
+  "title": "Matrices that commute with their integral"
+ },
+ {
+  "label": "l08:ex:oscillator",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.4",
+  "title": "An oscillator with modulated frequency"
+ },
+ {
+  "label": "l08:ex:jordanvarying",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.5",
+  "title": "A time-varying Jordan block"
+ },
+ {
+  "label": "l08:ex:expfails",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.6",
+  "title": "The exponential of the integral is wrong"
+ },
+ {
+  "label": "l08:thm:peanobaker",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.3",
+  "title": "Existence: the Peano–Baker series"
+ },
+ {
+  "label": "l08:ex:peanobaker",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.7",
+  "title": "Two Peano–Baker series that can be summed"
+ },
+ {
+  "label": "l08:lem:jacobi",
+  "chapter": 8,
+  "kind": "lemma",
+  "number": "8.1",
+  "title": "Jacobi's formula"
+ },
+ {
+  "label": "l08:thm:liouville",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.4",
+  "title": "Liouville's formula"
+ },
+ {
+  "label": "l08:ex:fundamental",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.8",
+  "title": "A fundamental matrix, two ways"
+ },
+ {
+  "label": "l08:pro:fmalgebra",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.3",
+  "title": "Algebra of fundamental matrices"
+ },
+ {
+  "label": "l08:pro:welldefined",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.4",
+  "title": "The transition matrix is well defined"
+ },
+ {
+  "label": "l08:thm:zi",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.5",
+  "title": "Zero-input response of an LTV system"
+ },
+ {
+  "label": "l08:thm:stmprops",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.6",
+  "title": "Properties of the state transition matrix"
+ },
+ {
+  "label": "l08:ex:stmtriangular",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.9",
+  "title": "A transition matrix with two arguments"
+ },
+ {
+  "label": "l08:thm:forced",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.7",
+  "title": "Variation of constants"
+ },
+ {
+  "label": "l08:thm:response",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.8",
+  "title": "Complete response of an LTV system"
+ },
+ {
+  "label": "l08:ex:average",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.10",
+  "title": "A running average"
+ },
+ {
+  "label": "l08:ex:forcedtriangular",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.11",
+  "title": "The triangular system with an input"
+ },
+ {
+  "label": "l08:pro:cob",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.5",
+  "title": "Time-varying change of state variables"
+ },
+ {
+  "label": "l08:thm:cobstm",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.9",
+  "title": "Transition matrix in new coordinates"
+ },
+ {
+  "label": "l08:ex:rotatingframe",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.12",
+  "title": "The rotating frame"
+ },
+ {
+  "label": "l08:ex:vinograd",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.13",
+  "title": "Stable eigenvalues, unstable system"
+ },
+ {
+  "label": "l08:lem:shift",
+  "chapter": 8,
+  "kind": "lemma",
+  "number": "8.2",
+  "title": "Shift invariance"
+ },
+ {
+  "label": "l08:pro:multipliers",
+  "chapter": 8,
+  "kind": "proposition",
+  "number": "8.6",
+  "title": "Multipliers are intrinsic"
+ },
+ {
+  "label": "l08:ex:vinogradmonodromy",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.14",
+  "title": "The monodromy of the Markus–Yamabe system"
+ },
+ {
+  "label": "l08:lem:log",
+  "chapter": 8,
+  "kind": "lemma",
+  "number": "8.3",
+  "title": "Matrix logarithm"
+ },
+ {
+  "label": "l08:thm:floquet",
+  "chapter": 8,
+  "kind": "theorem",
+  "number": "8.10",
+  "title": "Floquet"
+ },
+ {
+  "label": "l08:cor:reducible",
+  "chapter": 8,
+  "kind": "corollary",
+  "number": "8.1",
+  "title": "Periodic systems are reducible"
+ },
+ {
+  "label": "l08:ex:scalarperiodic",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.15",
+  "title": "A scalar periodic system"
+ },
+ {
+  "label": "l08:ex:switched",
+  "chapter": 8,
+  "kind": "example",
+  "number": "8.16",
+  "title": "Switching between two stable systems"
+ },
+ {
+  "label": "l09:ex:lineareq",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.1",
+  "title": "Equilibria of linear systems"
+ },
+ {
+  "label": "l09:ex:pendulumeq",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.2",
+  "title": "The pendulum"
+ },
+ {
+  "label": "l09:ex:bistable",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.3",
+  "title": "A scalar system with three equilibria"
+ },
+ {
+  "label": "l09:pro:shift",
+  "chapter": 9,
+  "kind": "proposition",
+  "number": "9.1",
+  "title": "Shifting an equilibrium to the origin"
+ },
+ {
+  "label": "l09:ex:oscstable",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.4",
+  "title": "The harmonic oscillator is stable"
+ },
+ {
+  "label": "l09:pro:hierarchy",
+  "chapter": 9,
+  "kind": "proposition",
+  "number": "9.2",
+  "title": "The stability hierarchy"
+ },
+ {
+  "label": "l09:ex:scalar",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.5",
+  "title": "Linear scalar system"
+ },
+ {
+  "label": "l09:ex:cubic",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.6",
+  "title": "Asymptotic but not exponential"
+ },
+ {
+  "label": "l09:ex:bistableclass",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.7",
+  "title": "Classifying the equilibria of $\\dot x = x - x^3$"
+ },
+ {
+  "label": "l09:pro:quadratic",
+  "chapter": 9,
+  "kind": "proposition",
+  "number": "9.3",
+  "title": "Rayleigh–Ritz inequality"
+ },
+ {
+  "label": "l09:thm:stable",
+  "chapter": 9,
+  "kind": "theorem",
+  "number": "9.1",
+  "title": "Lyapunov's stability theorem"
+ },
+ {
+  "label": "l09:thm:as",
+  "chapter": 9,
+  "kind": "theorem",
+  "number": "9.2",
+  "title": "Lyapunov's asymptotic stability theorem"
+ },
+ {
+  "label": "l09:ex:scalarlyap",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.8",
+  "title": "The scalar linear system, revisited"
+ },
+ {
+  "label": "l09:ex:cubiclyap",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.9",
+  "title": "The cubic system, revisited"
+ },
+ {
+  "label": "l09:ex:planar",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.10",
+  "title": "A planar nonlinear system"
+ },
+ {
+  "label": "l09:ex:pendulumlyap",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.11",
+  "title": "The damped pendulum"
+ },
+ {
+  "label": "l09:lem:gronwall",
+  "chapter": 9,
+  "kind": "lemma",
+  "number": "9.1",
+  "title": "A differential inequality"
+ },
+ {
+  "label": "l09:thm:es",
+  "chapter": 9,
+  "kind": "theorem",
+  "number": "9.3",
+  "title": "Exponential stability"
+ },
+ {
+  "label": "l09:ex:planarrate",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.12",
+  "title": "Rates for the planar system"
+ },
+ {
+  "label": "l09:thm:lasalle",
+  "chapter": 9,
+  "kind": "theorem",
+  "number": "9.4",
+  "title": "LaSalle's invariance principle"
+ },
+ {
+  "label": "l09:ex:msdlasalle",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.13",
+  "title": "The damped oscillator, by energy alone"
+ },
+ {
+  "label": "l09:ex:pendulumlasalle",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.14",
+  "title": "The damped pendulum, by energy alone"
+ },
+ {
+  "label": "l09:thm:dt",
+  "chapter": 9,
+  "kind": "theorem",
+  "number": "9.5",
+  "title": "Lyapunov's theorem in discrete time"
+ },
+ {
+  "label": "l09:ex:dtscalar",
+  "chapter": 9,
+  "kind": "example",
+  "number": "9.15",
+  "title": "Scalar discrete-time systems"
+ },
+ {
+  "label": "l10:pro:exponential",
+  "chapter": 10,
+  "kind": "proposition",
+  "number": "10.1",
+  "title": "Stability through the exponential"
+ },
+ {
+  "label": "l10:ex:familiar",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.1",
+  "title": "Two familiar systems"
+ },
+ {
+  "label": "l10:pro:qderivative",
+  "chapter": 10,
+  "kind": "proposition",
+  "number": "10.2",
+  "title": "Derivative of a quadratic form"
+ },
+ {
+  "label": "l10:thm:quadratic",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.1",
+  "title": "Quadratic Lyapunov functions"
+ },
+ {
+  "label": "l10:ex:identity",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.2",
+  "title": "The identity works"
+ },
+ {
+  "label": "l10:ex:identityfails",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.3",
+  "title": "The identity fails"
+ },
+ {
+  "label": "l10:ex:solve",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.4",
+  "title": "Solving the Lyapunov equation by hand"
+ },
+ {
+  "label": "l10:thm:lyapunov",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.2",
+  "title": "Lyapunov's theorem for LTI systems"
+ },
+ {
+  "label": "l10:ex:integral",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.5",
+  "title": "The integral formula"
+ },
+ {
+  "label": "l10:pro:operator",
+  "chapter": 10,
+  "kind": "proposition",
+  "number": "10.3",
+  "title": "The Lyapunov operator"
+ },
+ {
+  "label": "l10:pro:instability",
+  "chapter": 10,
+  "kind": "proposition",
+  "number": "10.4",
+  "title": "Instability from the Lyapunov equation"
+ },
+ {
+  "label": "l10:ex:detect",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.6",
+  "title": "Detecting instability"
+ },
+ {
+  "label": "l10:ex:modal",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.7",
+  "title": "Modal coordinates"
+ },
+ {
+  "label": "l10:lem:growth",
+  "chapter": 10,
+  "kind": "lemma",
+  "number": "10.1",
+  "title": "Growth bound on the exponential"
+ },
+ {
+  "label": "l10:thm:eigen",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.3",
+  "title": "Eigenvalue criterion"
+ },
+ {
+  "label": "l10:ex:testmatrices",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.8",
+  "title": "Two test matrices"
+ },
+ {
+  "label": "l10:ex:double",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.9",
+  "title": "A double eigenvalue at the origin"
+ },
+ {
+  "label": "l10:thm:marginal",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.4",
+  "title": "Eigenvalue classification"
+ },
+ {
+  "label": "l10:ex:marginalex",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.10",
+  "title": "Integrators and oscillators"
+ },
+ {
+  "label": "l10:thm:main",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.5",
+  "title": "Stability of continuous-time LTI systems"
+ },
+ {
+  "label": "l10:pro:cost",
+  "chapter": 10,
+  "kind": "proposition",
+  "number": "10.5",
+  "title": "The Lyapunov solution as a cost"
+ },
+ {
+  "label": "l10:ex:cost",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.11",
+  "title": "Energy of a transient"
+ },
+ {
+  "label": "l10:thm:lasalle",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.6",
+  "title": "LaSalle's principle for linear systems"
+ },
+ {
+  "label": "l10:thm:dtmain",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.7",
+  "title": "Stability of discrete-time LTI systems"
+ },
+ {
+  "label": "l10:ex:dt",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.12",
+  "title": "Discrete-time examples"
+ },
+ {
+  "label": "l10:thm:indirect",
+  "chapter": 10,
+  "kind": "theorem",
+  "number": "10.8",
+  "title": "Lyapunov's indirect method"
+ },
+ {
+  "label": "l10:ex:planarlin",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.13",
+  "title": "The planar system, revisited"
+ },
+ {
+  "label": "l10:ex:pendulum",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.14",
+  "title": "The damped pendulum"
+ },
+ {
+  "label": "l10:ex:epidemic",
+  "chapter": 10,
+  "kind": "example",
+  "number": "10.15",
+  "title": "The epidemic, revisited"
+ },
+ {
+  "label": "l11:ex:family",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.1",
+  "title": "A family with frozen-stable eigenvalues"
+ },
+ {
+  "label": "l11:thm:uniform",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.1",
+  "title": "Stability through the transition matrix"
+ },
+ {
+  "label": "l11:ex:nonuniform",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.2",
+  "title": "Stable but not uniformly stable"
+ },
+ {
+  "label": "l11:thm:ues",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.2",
+  "title": "Exponential stability via $\\Phi$"
+ },
+ {
+  "label": "l11:ex:asnotes",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.3",
+  "title": "Asymptotically but not exponentially stable"
+ },
+ {
+  "label": "l11:thm:uasues",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.3",
+  "title": "Uniform asymptotic is exponential"
+ },
+ {
+  "label": "l11:thm:integral",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.4",
+  "title": "An integral criterion"
+ },
+ {
+  "label": "l11:cor:lti",
+  "chapter": 11,
+  "kind": "corollary",
+  "number": "11.1",
+  "title": "LTI exponential stability by an integral"
+ },
+ {
+  "label": "l11:ex:robot",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.4",
+  "title": "A slowing robot"
+ },
+ {
+  "label": "l11:pro:derivative",
+  "chapter": 11,
+  "kind": "proposition",
+  "number": "11.1",
+  "title": "Derivative along trajectories"
+ },
+ {
+  "label": "l11:lem:diffineq",
+  "chapter": 11,
+  "kind": "lemma",
+  "number": "11.1",
+  "title": "A differential inequality"
+ },
+ {
+  "label": "l11:thm:lyapunov",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.5",
+  "title": "Lyapunov stability for LTV systems"
+ },
+ {
+  "label": "l11:ex:robotlyap",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.5",
+  "title": "The robot, by Lyapunov"
+ },
+ {
+  "label": "l11:ex:scalarP",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.6",
+  "title": "A scalar system with a moving $P(t)$"
+ },
+ {
+  "label": "l11:ex:familylyap",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.7",
+  "title": "The family, by Lyapunov"
+ },
+ {
+  "label": "l11:thm:converse",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.6",
+  "title": "Converse Lyapunov theorem"
+ },
+ {
+  "label": "l11:thm:iff",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.7",
+  "title": "Lyapunov characterization"
+ },
+ {
+  "label": "l11:ex:cost",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.8",
+  "title": "The cost of a late disturbance"
+ },
+ {
+  "label": "l11:thm:robust",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.8",
+  "title": "Robustness of exponential stability"
+ },
+ {
+  "label": "l11:ex:robust",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.9",
+  "title": "Two robustness margins"
+ },
+ {
+  "label": "l11:thm:robustltv",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.9",
+  "title": "Robustness via $\\Phi$"
+ },
+ {
+  "label": "l11:pro:periodicuniform",
+  "chapter": 11,
+  "kind": "proposition",
+  "number": "11.2",
+  "title": "Periodic systems are uniform"
+ },
+ {
+  "label": "l11:thm:periodic",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.10",
+  "title": "Stability of periodic systems"
+ },
+ {
+  "label": "l11:ex:familyfloquet",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.10",
+  "title": "Multipliers of the family"
+ },
+ {
+  "label": "l11:thm:dtlyapunov",
+  "chapter": 11,
+  "kind": "theorem",
+  "number": "11.11",
+  "title": "Discrete-time Lyapunov theorem"
+ },
+ {
+  "label": "l11:ex:dtalternating",
+  "chapter": 11,
+  "kind": "example",
+  "number": "11.11",
+  "title": "Alternating gains"
+ },
+ {
+  "label": "l12:thm:biboltv",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.1",
+  "title": "BIBO stability criterion"
+ },
+ {
+  "label": "l12:ex:notbibo",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.1",
+  "title": "Asymptotically stable but not BIBO"
+ },
+ {
+  "label": "l12:pro:uesbibo",
+  "chapter": 12,
+  "kind": "proposition",
+  "number": "12.1",
+  "title": "UES implies BIBO"
+ },
+ {
+  "label": "l12:thm:bibo",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.2",
+  "title": "BIBO stability of LTI systems"
+ },
+ {
+  "label": "l12:pro:gain",
+  "chapter": 12,
+  "kind": "proposition",
+  "number": "12.2",
+  "title": "The gain of a SISO system"
+ },
+ {
+  "label": "l12:ex:msdgain",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.2",
+  "title": "The gain of the mass–spring–damper"
+ },
+ {
+  "label": "l12:cor:hurwitz",
+  "chapter": 12,
+  "kind": "corollary",
+  "number": "12.1",
+  "title": "Internal stability implies BIBO stability"
+ },
+ {
+  "label": "l12:ex:hidden",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.3",
+  "title": "BIBO stable but internally unstable"
+ },
+ {
+  "label": "l12:pro:converse",
+  "chapter": 12,
+  "kind": "proposition",
+  "number": "12.3",
+  "title": "Two partial converses"
+ },
+ {
+  "label": "l12:thm:dtbibo",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.3",
+  "title": "Discrete-time BIBO stability"
+ },
+ {
+  "label": "l12:ex:dtgain",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.4",
+  "title": "A discrete-time gain"
+ },
+ {
+  "label": "l12:thm:iss",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.4",
+  "title": "ISS of linear systems"
+ },
+ {
+  "label": "l12:cor:ltiiss",
+  "chapter": 12,
+  "kind": "corollary",
+  "number": "12.2",
+  "title": "ISS of LTI systems"
+ },
+ {
+  "label": "l12:ex:scalariss",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.5",
+  "title": "A scalar system"
+ },
+ {
+  "label": "l12:thm:isslyap",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.5",
+  "title": "ISS from a quadratic Lyapunov function"
+ },
+ {
+  "label": "l12:ex:robotiss",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.6",
+  "title": "The robot under a curvature disturbance"
+ },
+ {
+  "label": "l12:thm:boundedreal",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.6",
+  "title": "The bounded-real Lyapunov inequality"
+ },
+ {
+  "label": "l12:ex:l2gain",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.7",
+  "title": "Energy gains of two systems"
+ },
+ {
+  "label": "l12:lem:causal",
+  "chapter": 12,
+  "kind": "lemma",
+  "number": "12.1",
+  "title": "Causality and truncation"
+ },
+ {
+  "label": "l12:thm:smallgain",
+  "chapter": 12,
+  "kind": "theorem",
+  "number": "12.7",
+  "title": "Small-gain theorem"
+ },
+ {
+  "label": "l12:ex:smallgain",
+  "chapter": 12,
+  "kind": "example",
+  "number": "12.8",
+  "title": "Small gain around a scalar system"
+ },
+ {
+  "label": "l12:cor:smallgainrobust",
+  "chapter": 12,
+  "kind": "corollary",
+  "number": "12.3",
+  "title": "Robustness by small gain"
+ },
+ {
+  "label": "l13:ex:cart",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.1",
+  "title": "A cart on a line"
+ },
+ {
+  "label": "l13:thm:surjective",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.1",
+  "title": "Controllability as surjectivity"
+ },
+ {
+  "label": "l13:pro:adjoint",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.1",
+  "title": "Adjoint of the reachability operator"
+ },
+ {
+  "label": "l13:pro:range",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.2",
+  "title": "Range of $\\mathcal L_r$ and of $\\mathcal L_r\\mathcal L_r^*$"
+ },
+ {
+  "label": "l13:thm:gramian",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.2",
+  "title": "Gramian test for controllability"
+ },
+ {
+  "label": "l13:ex:cartgramian",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.2",
+  "title": "The Gramian of the cart"
+ },
+ {
+  "label": "l13:ex:decoupled",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.3",
+  "title": "A state the input cannot touch"
+ },
+ {
+  "label": "l13:pro:gramianode",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.3",
+  "title": "Differential equation for the Gramian"
+ },
+ {
+  "label": "l13:thm:minenergy",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.3",
+  "title": "Minimum-energy input"
+ },
+ {
+  "label": "l13:ex:cartinput",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.4",
+  "title": "Moving the cart in time $T$"
+ },
+ {
+  "label": "l13:pro:notions",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.4",
+  "title": "Three notions of controllability"
+ },
+ {
+  "label": "l13:pro:ellipsoid",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.5",
+  "title": "The reachable ellipsoid"
+ },
+ {
+  "label": "l13:ex:cartellipsoid",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.5",
+  "title": "Cheap and expensive directions for the cart"
+ },
+ {
+  "label": "l13:thm:infinite",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.4",
+  "title": "Infinite-horizon Gramian"
+ },
+ {
+  "label": "l13:ex:infinite",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.6",
+  "title": "A stable two-state system"
+ },
+ {
+  "label": "l13:thm:ltv",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.5",
+  "title": "Gramian test for LTV systems"
+ },
+ {
+  "label": "l13:ex:ltvrescue",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.7",
+  "title": "Controllable only because it varies"
+ },
+ {
+  "label": "l13:ex:ltvinterval",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.8",
+  "title": "Controllability that depends on the interval"
+ },
+ {
+  "label": "l13:thm:kalman",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.6",
+  "title": "Kalman rank condition"
+ },
+ {
+  "label": "l13:cor:reachable",
+  "chapter": 13,
+  "kind": "corollary",
+  "number": "13.1",
+  "title": "The reachable subspace"
+ },
+ {
+  "label": "l13:ex:kalman",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.9",
+  "title": "Three rank computations"
+ },
+ {
+  "label": "l13:pro:invariance",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.6",
+  "title": "Invariance under coordinate changes"
+ },
+ {
+  "label": "l13:pro:companion",
+  "chapter": 13,
+  "kind": "proposition",
+  "number": "13.7",
+  "title": "Companion forms are controllable"
+ },
+ {
+  "label": "l13:thm:pbheig",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.7",
+  "title": "PBH eigenvector test"
+ },
+ {
+  "label": "l13:thm:pbhrank",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.8",
+  "title": "PBH rank test"
+ },
+ {
+  "label": "l13:ex:pbh",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.10",
+  "title": "Uncontrollable modes identified"
+ },
+ {
+  "label": "l13:thm:modal",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.9",
+  "title": "Modal test"
+ },
+ {
+  "label": "l13:ex:modal",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.11",
+  "title": "Diagonal and Jordan cases"
+ },
+ {
+  "label": "l13:thm:main",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.10",
+  "title": "Controllability of LTI systems"
+ },
+ {
+  "label": "l13:thm:dt",
+  "chapter": 13,
+  "kind": "theorem",
+  "number": "13.11",
+  "title": "Discrete-time reachability"
+ },
+ {
+  "label": "l13:ex:nilpotent",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.12",
+  "title": "Controllable to the origin but not reachable"
+ },
+ {
+  "label": "l13:ex:dtcart",
+  "chapter": 13,
+  "kind": "example",
+  "number": "13.13",
+  "title": "The forward-Euler cart revisited"
+ },
+ {
+  "label": "l14:pro:knowninput",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.1",
+  "title": "The input does not matter"
+ },
+ {
+  "label": "l14:ex:cart",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.1",
+  "title": "A cart with a position sensor"
+ },
+ {
+  "label": "l14:thm:injective",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.1",
+  "title": "Observability as injectivity"
+ },
+ {
+  "label": "l14:pro:adjoint",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.2",
+  "title": "Adjoint of the observability operator"
+ },
+ {
+  "label": "l14:pro:nullspace",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.3",
+  "title": "Null space of $\\mathcal L_o$ and of $\\mathcal L_o^*\\mathcal L_o$"
+ },
+ {
+  "label": "l14:thm:gramian",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.2",
+  "title": "Gramian test for observability"
+ },
+ {
+  "label": "l14:ex:cartgramian",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.2",
+  "title": "The Gramian of the cart"
+ },
+ {
+  "label": "l14:ex:decoupled",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.3",
+  "title": "A state the output cannot see"
+ },
+ {
+  "label": "l14:pro:gramianode",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.4",
+  "title": "Differential equation for the Gramian"
+ },
+ {
+  "label": "l14:thm:reconstruct",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.3",
+  "title": "Least-squares reconstruction"
+ },
+ {
+  "label": "l14:ex:cartreconstruct",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.4",
+  "title": "Reconstructing the cart's state"
+ },
+ {
+  "label": "l14:pro:notions",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.5",
+  "title": "Three notions of observability"
+ },
+ {
+  "label": "l14:pro:energy",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.6",
+  "title": "Output energy"
+ },
+ {
+  "label": "l14:pro:ellipsoid",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.7",
+  "title": "The quiet ellipsoid"
+ },
+ {
+  "label": "l14:ex:cartellipsoid",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.5",
+  "title": "Loud and quiet directions for the cart"
+ },
+ {
+  "label": "l14:thm:infinite",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.4",
+  "title": "Infinite-horizon Gramian"
+ },
+ {
+  "label": "l14:ex:infinite",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.6",
+  "title": "A stable two-state system"
+ },
+ {
+  "label": "l14:thm:ltv",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.5",
+  "title": "Gramian test for LTV systems"
+ },
+ {
+  "label": "l14:ex:ltvrescue",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.7",
+  "title": "Observable only because it varies"
+ },
+ {
+  "label": "l14:ex:ltvinterval",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.8",
+  "title": "Observability that depends on the interval"
+ },
+ {
+  "label": "l14:thm:kalman",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.6",
+  "title": "Kalman rank condition"
+ },
+ {
+  "label": "l14:cor:unobservable",
+  "chapter": 14,
+  "kind": "corollary",
+  "number": "14.1",
+  "title": "The unobservable subspace"
+ },
+ {
+  "label": "l14:ex:kalman",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.9",
+  "title": "Three rank computations"
+ },
+ {
+  "label": "l14:pro:invariance",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.8",
+  "title": "Invariance under coordinate changes"
+ },
+ {
+  "label": "l14:pro:companion",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.9",
+  "title": "Observable canonical forms are observable"
+ },
+ {
+  "label": "l14:thm:pbheig",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.7",
+  "title": "PBH eigenvector test"
+ },
+ {
+  "label": "l14:thm:pbhrank",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.8",
+  "title": "PBH rank test"
+ },
+ {
+  "label": "l14:ex:pbh",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.10",
+  "title": "Unobservable modes identified"
+ },
+ {
+  "label": "l14:thm:modal",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.9",
+  "title": "Modal test"
+ },
+ {
+  "label": "l14:ex:modal",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.11",
+  "title": "Diagonal and Jordan cases"
+ },
+ {
+  "label": "l14:thm:main",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.10",
+  "title": "Observability of LTI systems"
+ },
+ {
+  "label": "l14:thm:dt",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.11",
+  "title": "Discrete-time observability"
+ },
+ {
+  "label": "l14:ex:nilpotent",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.12",
+  "title": "Reconstructible but not observable"
+ },
+ {
+  "label": "l14:ex:dtcart",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.13",
+  "title": "The forward-Euler cart revisited"
+ },
+ {
+  "label": "l14:thm:duality",
+  "chapter": 14,
+  "kind": "theorem",
+  "number": "14.12",
+  "title": "Duality"
+ },
+ {
+  "label": "l14:pro:adjointdual",
+  "chapter": 14,
+  "kind": "proposition",
+  "number": "14.10",
+  "title": "Duality through the adjoint"
+ },
+ {
+  "label": "l14:ex:duality",
+  "chapter": 14,
+  "kind": "example",
+  "number": "14.14",
+  "title": "Duality on the cart and the canonical forms"
+ },
+ {
+  "label": "l15:pro:extremal",
+  "chapter": 15,
+  "kind": "proposition",
+  "number": "15.1",
+  "title": "Extremal invariant subspaces"
+ },
+ {
+  "label": "l15:ex:twin",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.1",
+  "title": "Two identical systems"
+ },
+ {
+  "label": "l15:thm:ctrb",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.1",
+  "title": "Controllability decomposition"
+ },
+ {
+  "label": "l15:cor:ctrbmodes",
+  "chapter": 15,
+  "kind": "corollary",
+  "number": "15.1",
+  "title": "Uncontrollable modes"
+ },
+ {
+  "label": "l15:ex:ctrb",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.2",
+  "title": "Two tanks and a sump"
+ },
+ {
+  "label": "l15:ex:jordan",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.3",
+  "title": "One eigenvalue on both sides"
+ },
+ {
+  "label": "l15:thm:obsv",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.2",
+  "title": "Observability decomposition"
+ },
+ {
+  "label": "l15:cor:obsvmodes",
+  "chapter": 15,
+  "kind": "corollary",
+  "number": "15.2",
+  "title": "Unobservable modes"
+ },
+ {
+  "label": "l15:ex:obsv",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.4",
+  "title": "An oscillator, a filter and one sensor"
+ },
+ {
+  "label": "l15:lem:intsum",
+  "chapter": 15,
+  "kind": "lemma",
+  "number": "15.1",
+  "title": "Intersections and sums of invariant subspaces"
+ },
+ {
+  "label": "l15:thm:kalman",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.3",
+  "title": "Kalman decomposition"
+ },
+ {
+  "label": "l15:ex:kalman",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.5",
+  "title": "A four-state system with all four parts"
+ },
+ {
+  "label": "l15:ex:orthtanks",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.6",
+  "title": "The tanks in orthonormal coordinates"
+ },
+ {
+  "label": "l15:ex:vandermonde",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.7",
+  "title": "Controllable, with a nearly singular $\\mathcal{C}$"
+ },
+ {
+  "label": "l15:pro:generic",
+  "chapter": 15,
+  "kind": "proposition",
+  "number": "15.2",
+  "title": "Controllability is generic"
+ },
+ {
+  "label": "l15:ex:oscillators",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.8",
+  "title": "Two coupled oscillators"
+ },
+ {
+  "label": "l15:thm:io",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.4",
+  "title": "The input–output map sees only $z_1$"
+ },
+ {
+  "label": "l15:cor:bibo",
+  "chapter": 15,
+  "kind": "corollary",
+  "number": "15.3",
+  "title": "BIBO stability and hidden modes"
+ },
+ {
+  "label": "l15:ex:hidden",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.9",
+  "title": "Example 12.3 decomposed"
+ },
+ {
+  "label": "l15:thm:pbhstab",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.5",
+  "title": "PBH tests, half-plane form"
+ },
+ {
+  "label": "l15:pro:feedback",
+  "chapter": 15,
+  "kind": "proposition",
+  "number": "15.3",
+  "title": "Feedback keeps the hidden block"
+ },
+ {
+  "label": "l15:ex:stab",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.10",
+  "title": "Four verdicts"
+ },
+ {
+  "label": "l15:thm:dt",
+  "chapter": 15,
+  "kind": "theorem",
+  "number": "15.6",
+  "title": "The decompositions in discrete time"
+ },
+ {
+  "label": "l15:ex:dt",
+  "chapter": 15,
+  "kind": "example",
+  "number": "15.11",
+  "title": "Two verdicts in discrete time"
+ },
+ {
+  "label": "l16:pro:markov",
+  "chapter": 16,
+  "kind": "proposition",
+  "number": "16.1",
+  "title": "Markov parameters determine $h$"
+ },
+ {
+  "label": "l16:pro:factor",
+  "chapter": 16,
+  "kind": "proposition",
+  "number": "16.2",
+  "title": "Hankel factorization"
+ },
+ {
+  "label": "l16:ex:decoupled",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.1",
+  "title": "Two decoupled modes and one sensor"
+ },
+ {
+  "label": "l16:pro:stabilize",
+  "chapter": 16,
+  "kind": "proposition",
+  "number": "16.3",
+  "title": "Rank stabilization"
+ },
+ {
+  "label": "l16:thm:hankelrank",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.1",
+  "title": "Hankel rank and the Kalman decomposition"
+ },
+ {
+  "label": "l16:thm:minimal",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.2",
+  "title": "Minimal realizations"
+ },
+ {
+  "label": "l16:ex:tanks",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.2",
+  "title": "Reducing a three-state model"
+ },
+ {
+  "label": "l16:thm:unique",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.3",
+  "title": "Minimal realizations are similar"
+ },
+ {
+  "label": "l16:ex:match",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.3",
+  "title": "Matching two minimal realizations"
+ },
+ {
+  "label": "l16:cor:invariants",
+  "chapter": 16,
+  "kind": "corollary",
+  "number": "16.1",
+  "title": "Invariants of the impulse response"
+ },
+ {
+  "label": "l16:lem:factor",
+  "chapter": 16,
+  "kind": "lemma",
+  "number": "16.1",
+  "title": "Full-rank factorizations"
+ },
+ {
+  "label": "l16:thm:hokalman",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.4",
+  "title": "Ho–Kalman"
+ },
+ {
+  "label": "l16:ex:hokalman",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.4",
+  "title": "Realizing a sequence"
+ },
+ {
+  "label": "l16:pro:transform",
+  "chapter": 16,
+  "kind": "proposition",
+  "number": "16.4",
+  "title": "Gramians under a change of coordinates"
+ },
+ {
+  "label": "l16:ex:scaling",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.5",
+  "title": "Scaling the coordinates"
+ },
+ {
+  "label": "l16:lem:xyyx",
+  "chapter": 16,
+  "kind": "lemma",
+  "number": "16.2",
+  "title": "Eigenvalues of $XY$ and $YX$"
+ },
+ {
+  "label": "l16:pro:product",
+  "chapter": 16,
+  "kind": "proposition",
+  "number": "16.5",
+  "title": "Eigenvalues of the Gramian product"
+ },
+ {
+  "label": "l16:thm:hankelop",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.5",
+  "title": "The Hankel operator"
+ },
+ {
+  "label": "l16:ex:decoupledhsv",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.6",
+  "title": "Hankel singular values of the two-mode system"
+ },
+ {
+  "label": "l16:thm:balanced",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.6",
+  "title": "Balancing transformation"
+ },
+ {
+  "label": "l16:ex:balance",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.7",
+  "title": "Balancing by a rotation"
+ },
+ {
+  "label": "l16:thm:truncation",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.7",
+  "title": "Balanced truncation"
+ },
+ {
+  "label": "l16:ex:truncate",
+  "chapter": 16,
+  "kind": "example",
+  "number": "16.8",
+  "title": "Truncating the balanced example"
+ },
+ {
+  "label": "l16:thm:errorbound",
+  "chapter": 16,
+  "kind": "theorem",
+  "number": "16.8",
+  "title": "Error bound for balanced truncation"
+ },
+ {
+  "label": "l17:ex:outputfb",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.1",
+  "title": "Output feedback on the cart"
+ },
+ {
+  "label": "l17:ex:questions",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.2",
+  "title": "Two design questions"
+ },
+ {
+  "label": "l17:thm:placement",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.1",
+  "title": "Eigenvalue placement"
+ },
+ {
+  "label": "l17:pro:charpoly",
+  "chapter": 17,
+  "kind": "proposition",
+  "number": "17.1",
+  "title": "Companion characteristic polynomial"
+ },
+ {
+  "label": "l17:pro:ccfplacement",
+  "chapter": 17,
+  "kind": "proposition",
+  "number": "17.2",
+  "title": "Placement in canonical form"
+ },
+ {
+  "label": "l17:ex:ccf",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.3",
+  "title": "Stabilizing a double eigenvalue"
+ },
+ {
+  "label": "l17:lem:lastrow",
+  "chapter": 17,
+  "kind": "lemma",
+  "number": "17.1",
+  "title": "The last row of $\\mathcal{C}^{-1}$"
+ },
+ {
+  "label": "l17:thm:convert",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.2",
+  "title": "Conversion to canonical form"
+ },
+ {
+  "label": "l17:ex:convert",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.4",
+  "title": "Converting and placing"
+ },
+ {
+  "label": "l17:cor:ackermann",
+  "chapter": 17,
+  "kind": "corollary",
+  "number": "17.1",
+  "title": "Ackermann's formula"
+ },
+ {
+  "label": "l17:ex:ackermann",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.5",
+  "title": "Ackermann's formula at work"
+ },
+ {
+  "label": "l17:lem:heymann",
+  "chapter": 17,
+  "kind": "lemma",
+  "number": "17.2",
+  "title": "Heymann's lemma"
+ },
+ {
+  "label": "l17:thm:mimo",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.3",
+  "title": "Multi-input placement"
+ },
+ {
+  "label": "l17:ex:heymann",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.6",
+  "title": "Placement with two inputs"
+ },
+ {
+  "label": "l17:thm:kleinman",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.4",
+  "title": "Stabilization by the Gramian"
+ },
+ {
+  "label": "l17:ex:scalargramian",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.7",
+  "title": "The Gramian gain for a scalar system"
+ },
+ {
+  "label": "l17:lem:wdot",
+  "chapter": 17,
+  "kind": "lemma",
+  "number": "17.3",
+  "title": "Derivative of the sliding-window Gramian"
+ },
+ {
+  "label": "l17:thm:ltv",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.5",
+  "title": "Gramian feedback for LTV systems"
+ },
+ {
+  "label": "l17:cor:rate",
+  "chapter": 17,
+  "kind": "corollary",
+  "number": "17.2",
+  "title": "Gramian feedback with a prescribed rate"
+ },
+ {
+  "label": "l17:thm:stab",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.6",
+  "title": "Stabilizing state feedback"
+ },
+ {
+  "label": "l17:ex:stab",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.8",
+  "title": "One movable eigenvalue"
+ },
+ {
+  "label": "l17:thm:dt",
+  "chapter": 17,
+  "kind": "theorem",
+  "number": "17.7",
+  "title": "Discrete-time placement"
+ },
+ {
+  "label": "l17:pro:deadbeat",
+  "chapter": 17,
+  "kind": "proposition",
+  "number": "17.3",
+  "title": "Deadbeat control ends the transient"
+ },
+ {
+  "label": "l17:ex:deadbeat",
+  "chapter": 17,
+  "kind": "example",
+  "number": "17.9",
+  "title": "Deadbeat control of the zero-order-hold cart"
+ },
+ {
+  "label": "l18:pro:error",
+  "chapter": 18,
+  "kind": "proposition",
+  "number": "18.1",
+  "title": "Error dynamics"
+ },
+ {
+  "label": "l18:ex:cart",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.1",
+  "title": "An observer for the cart"
+ },
+ {
+  "label": "l18:thm:placement",
+  "chapter": 18,
+  "kind": "theorem",
+  "number": "18.1",
+  "title": "Observer eigenvalue placement"
+ },
+ {
+  "label": "l18:cor:ackermann",
+  "chapter": 18,
+  "kind": "corollary",
+  "number": "18.1",
+  "title": "Ackermann's formula for observers"
+ },
+ {
+  "label": "l18:ex:ackermann",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.2",
+  "title": "Ackermann's formula on the cart"
+ },
+ {
+  "label": "l18:thm:detectable",
+  "chapter": 18,
+  "kind": "theorem",
+  "number": "18.2",
+  "title": "Observers and detectability"
+ },
+ {
+  "label": "l18:ex:detectable",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.3",
+  "title": "A detectable but unobservable pair"
+ },
+ {
+  "label": "l18:thm:gramian",
+  "chapter": 18,
+  "kind": "theorem",
+  "number": "18.3",
+  "title": "Gramian observer gain"
+ },
+ {
+  "label": "l18:ex:gramian",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.4",
+  "title": "The Gramian gain for the cart"
+ },
+ {
+  "label": "l18:thm:ltv",
+  "chapter": 18,
+  "kind": "theorem",
+  "number": "18.4",
+  "title": "Gramian observer gain, time-varying case"
+ },
+ {
+  "label": "l18:cor:rate",
+  "chapter": 18,
+  "kind": "corollary",
+  "number": "18.2",
+  "title": "Observer with a prescribed rate"
+ },
+ {
+  "label": "l18:ex:ltv",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.5",
+  "title": "An observer for the rotating sensor"
+ },
+ {
+  "label": "l18:thm:separation",
+  "chapter": 18,
+  "kind": "theorem",
+  "number": "18.5",
+  "title": "Separation principle"
+ },
+ {
+  "label": "l18:cor:existence",
+  "chapter": 18,
+  "kind": "corollary",
+  "number": "18.3",
+  "title": "Existence"
+ },
+ {
+  "label": "l18:pro:hidden",
+  "chapter": 18,
+  "kind": "proposition",
+  "number": "18.2",
+  "title": "Hidden modes survive feedback"
+ },
+ {
+  "label": "l18:ex:separation",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.6",
+  "title": "The cart under estimated-state feedback"
+ },
+ {
+  "label": "l18:pro:dterror",
+  "chapter": 18,
+  "kind": "proposition",
+  "number": "18.3",
+  "title": "Discrete-time error dynamics"
+ },
+ {
+  "label": "l18:pro:deadbeat",
+  "chapter": 18,
+  "kind": "proposition",
+  "number": "18.4",
+  "title": "Deadbeat observer"
+ },
+ {
+  "label": "l18:ex:deadbeat",
+  "chapter": 18,
+  "kind": "example",
+  "number": "18.7",
+  "title": "A deadbeat observer for the zero-order-hold cart"
+ },
+ {
+  "label": "l19:pro:regmatrix",
+  "chapter": 19,
+  "kind": "proposition",
+  "number": "19.1",
+  "title": "The regulator matrix"
+ },
+ {
+  "label": "l19:thm:feedforward",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.1",
+  "title": "Setpoint tracking by feedforward"
+ },
+ {
+  "label": "l19:ex:msd",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.1",
+  "title": "Setpoint tracking for the oscillator"
+ },
+ {
+  "label": "l19:ex:velocity",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.2",
+  "title": "A reference that cannot be held at steady state"
+ },
+ {
+  "label": "l19:pro:offset",
+  "chapter": 19,
+  "kind": "proposition",
+  "number": "19.2",
+  "title": "Steady-state offset"
+ },
+ {
+  "label": "l19:ex:msdoffset",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.3",
+  "title": "Offset of the oscillator loop"
+ },
+ {
+  "label": "l19:thm:augctrb",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.2",
+  "title": "Controllability of the augmented pair"
+ },
+ {
+  "label": "l19:thm:integral",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.3",
+  "title": "Integral action"
+ },
+ {
+  "label": "l19:ex:msdintegral",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.4",
+  "title": "Integral control of the oscillator"
+ },
+ {
+  "label": "l19:pro:obsseparation",
+  "chapter": 19,
+  "kind": "proposition",
+  "number": "19.3",
+  "title": "Separation with integral action"
+ },
+ {
+  "label": "l19:ex:msdobserver",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.5",
+  "title": "Output feedback for the oscillator"
+ },
+ {
+  "label": "l19:thm:distobsv",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.4",
+  "title": "Observability of the augmented pair"
+ },
+ {
+  "label": "l19:thm:distrejection",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.5",
+  "title": "Disturbance rejection by observer"
+ },
+ {
+  "label": "l19:ex:msddist",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.6",
+  "title": "A disturbance observer for the oscillator"
+ },
+ {
+  "label": "l19:thm:dt",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.6",
+  "title": "Discrete-time integral action"
+ },
+ {
+  "label": "l19:ex:dtscalar",
+  "chapter": 19,
+  "kind": "example",
+  "number": "19.7",
+  "title": "Deadbeat integral control"
+ },
+ {
+  "label": "l19:thm:francis",
+  "chapter": 19,
+  "kind": "theorem",
+  "number": "19.7",
+  "title": "Regulation with an exosystem"
+ },
+ {
+  "label": "l20:ex:cart",
+  "chapter": 20,
+  "kind": "example",
+  "number": "20.1",
+  "title": "The zero-order-hold cart"
+ },
+ {
+  "label": "l20:thm:bellman",
+  "chapter": 20,
+  "kind": "theorem",
+  "number": "20.1",
+  "title": "Principle of optimality (Bellman equation)"
+ },
+ {
+  "label": "l20:lem:quadmin",
+  "chapter": 20,
+  "kind": "lemma",
+  "number": "20.1",
+  "title": "Minimizing a quadratic"
+ },
+ {
+  "label": "l20:thm:riccati",
+  "chapter": 20,
+  "kind": "theorem",
+  "number": "20.2",
+  "title": "Finite-horizon LQR solution"
+ },
+ {
+  "label": "l20:pro:joseph",
+  "chapter": 20,
+  "kind": "proposition",
+  "number": "20.1",
+  "title": "Equivalent forms of the recursion"
+ },
+ {
+  "label": "l20:ex:riccaticart",
+  "chapter": 20,
+  "kind": "example",
+  "number": "20.2",
+  "title": "Riccati recursion for the cart"
+ },
+ {
+  "label": "l20:ex:twenty",
+  "chapter": 20,
+  "kind": "example",
+  "number": "20.3",
+  "title": "The cart over twenty steps"
+ },
+ {
+  "label": "l20:thm:ltv",
+  "chapter": 20,
+  "kind": "theorem",
+  "number": "20.3",
+  "title": "Time-varying LQR"
+ },
+ {
+  "label": "l20:thm:tracking",
+  "chapter": 20,
+  "kind": "theorem",
+  "number": "20.4",
+  "title": "LQR tracking"
+ },
+ {
+  "label": "l21:ex:infinite",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.1",
+  "title": "A problem with no finite cost"
+ },
+ {
+  "label": "l21:pro:controllable",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.1",
+  "title": "Finite cost under controllability"
+ },
+ {
+  "label": "l21:pro:feedbackcost",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.2",
+  "title": "Cost of a stabilizing feedback"
+ },
+ {
+  "label": "l21:pro:necessary",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.3",
+  "title": "Finite cost forces stabilizability"
+ },
+ {
+  "label": "l21:pro:bellman",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.4",
+  "title": "Stationary Bellman equation"
+ },
+ {
+  "label": "l21:lem:square",
+  "chapter": 21,
+  "kind": "lemma",
+  "number": "21.1",
+  "title": "Completing the square on the infinite horizon"
+ },
+ {
+  "label": "l21:thm:dare",
+  "chapter": 21,
+  "kind": "theorem",
+  "number": "21.1",
+  "title": "Infinite-horizon LQR solution"
+ },
+ {
+  "label": "l21:ex:scalar",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.2",
+  "title": "The unstable scalar system"
+ },
+ {
+  "label": "l21:ex:zeroQ",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.3",
+  "title": "An optimal regulator that does not regulate"
+ },
+ {
+  "label": "l21:thm:stability",
+  "chapter": 21,
+  "kind": "theorem",
+  "number": "21.2",
+  "title": "Closed-loop stability and uniqueness"
+ },
+ {
+  "label": "l21:cor:anyterminal",
+  "chapter": 21,
+  "kind": "corollary",
+  "number": "21.1",
+  "title": "Convergence from any terminal weight"
+ },
+ {
+  "label": "l21:ex:cart",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.4",
+  "title": "The cart, infinite horizon"
+ },
+ {
+  "label": "l21:pro:lyapunov",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.5",
+  "title": "Decrease of the value function"
+ },
+ {
+  "label": "l21:pro:bestgain",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.6",
+  "title": "Optimality among stabilizing gains"
+ },
+ {
+  "label": "l21:pro:rhc",
+  "chapter": 21,
+  "kind": "proposition",
+  "number": "21.7",
+  "title": "RHC is a constant feedback"
+ },
+ {
+  "label": "l21:ex:onestep",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.5",
+  "title": "One-step-ahead control"
+ },
+ {
+  "label": "l21:ex:twostep",
+  "chapter": 21,
+  "kind": "example",
+  "number": "21.6",
+  "title": "Two steps ahead"
+ },
+ {
+  "label": "l22:pro:euler",
+  "chapter": 22,
+  "kind": "proposition",
+  "number": "22.1",
+  "title": "Euler discretization"
+ },
+ {
+  "label": "l22:lem:square",
+  "chapter": 22,
+  "kind": "lemma",
+  "number": "22.1",
+  "title": "Completing the square along trajectories"
+ },
+ {
+  "label": "l22:thm:finite",
+  "chapter": 22,
+  "kind": "theorem",
+  "number": "22.1",
+  "title": "Continuous-time finite-horizon LQR"
+ },
+ {
+  "label": "l22:ex:scalar",
+  "chapter": 22,
+  "kind": "example",
+  "number": "22.1",
+  "title": "The scalar integrator"
+ },
+ {
+  "label": "l22:pro:finitecost",
+  "chapter": 22,
+  "kind": "proposition",
+  "number": "22.2",
+  "title": "Finite cost in continuous time"
+ },
+ {
+  "label": "l22:lem:aresquare",
+  "chapter": 22,
+  "kind": "lemma",
+  "number": "22.2",
+  "title": "Completing the square with a CARE solution"
+ },
+ {
+  "label": "l22:thm:care",
+  "chapter": 22,
+  "kind": "theorem",
+  "number": "22.2",
+  "title": "Continuous-time infinite-horizon LQR"
+ },
+ {
+  "label": "l22:thm:stability",
+  "chapter": 22,
+  "kind": "theorem",
+  "number": "22.3",
+  "title": "Closed-loop stability and uniqueness"
+ },
+ {
+  "label": "l22:cor:anyterminal",
+  "chapter": 22,
+  "kind": "corollary",
+  "number": "22.1",
+  "title": "Convergence from any terminal weight"
+ },
+ {
+  "label": "l22:ex:infscalar",
+  "chapter": 22,
+  "kind": "example",
+  "number": "22.2",
+  "title": "The scalar system in continuous time"
+ },
+ {
+  "label": "l22:ex:doubleint",
+  "chapter": 22,
+  "kind": "example",
+  "number": "22.3",
+  "title": "The cart in continuous time"
+ },
+ {
+  "label": "l22:pro:margin",
+  "chapter": 22,
+  "kind": "proposition",
+  "number": "22.3",
+  "title": "Gain margin of the LQR loop"
+ },
+ {
+  "label": "l22:thm:kleinman",
+  "chapter": 22,
+  "kind": "theorem",
+  "number": "22.4",
+  "title": "Policy iteration"
+ },
+ {
+  "label": "l22:ex:kleinman",
+  "chapter": 22,
+  "kind": "example",
+  "number": "22.4",
+  "title": "Policy iteration for a scalar system"
+ },
+ {
+  "label": "l23:pro:covariance",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.1",
+  "title": "Covariance matrices"
+ },
+ {
+  "label": "l23:pro:affine",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.2",
+  "title": "Affine transformations"
+ },
+ {
+  "label": "l23:pro:trace",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.3",
+  "title": "Expectation of a quadratic form"
+ },
+ {
+  "label": "l23:ex:fourpoint",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.1",
+  "title": "A four-point distribution"
+ },
+ {
+  "label": "l23:pro:sum",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.4",
+  "title": "Sums of uncorrelated vectors"
+ },
+ {
+  "label": "l23:pro:substitution",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.5",
+  "title": "Substitution rule"
+ },
+ {
+  "label": "l23:pro:propagation",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.6",
+  "title": "Propagation of mean and covariance"
+ },
+ {
+  "label": "l23:ex:randomwalk",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.2",
+  "title": "A scalar system driven by noise"
+ },
+ {
+  "label": "l23:pro:steady",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.7",
+  "title": "Steady-state covariance"
+ },
+ {
+  "label": "l23:ex:stein",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.3",
+  "title": "Steady-state covariance of a second-order system"
+ },
+ {
+  "label": "l23:pro:feedback",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.8",
+  "title": "A linear feedback under noise"
+ },
+ {
+  "label": "l23:ex:onestep",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.4",
+  "title": "One step"
+ },
+ {
+  "label": "l23:thm:bellman",
+  "chapter": 23,
+  "kind": "theorem",
+  "number": "23.1",
+  "title": "Stochastic dynamic programming principle"
+ },
+ {
+  "label": "l23:pro:onestep",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.9",
+  "title": "One step through the noise"
+ },
+ {
+  "label": "l23:lem:square",
+  "chapter": 23,
+  "kind": "lemma",
+  "number": "23.1",
+  "title": "One-step completing of the square"
+ },
+ {
+  "label": "l23:lem:noisysquare",
+  "chapter": 23,
+  "kind": "lemma",
+  "number": "23.2",
+  "title": "Completing the square with noise"
+ },
+ {
+  "label": "l23:thm:solution",
+  "chapter": 23,
+  "kind": "theorem",
+  "number": "23.2",
+  "title": "LQ stochastic control solution"
+ },
+ {
+  "label": "l23:ex:integrator",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.5",
+  "title": "Regulating a random walk"
+ },
+ {
+  "label": "l23:ex:doubleint",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.6",
+  "title": "The cart with a force disturbance"
+ },
+ {
+  "label": "l23:lem:dualtrace",
+  "chapter": 23,
+  "kind": "lemma",
+  "number": "23.3",
+  "title": "Dual trace identity"
+ },
+ {
+  "label": "l23:thm:average",
+  "chapter": 23,
+  "kind": "theorem",
+  "number": "23.3",
+  "title": "Average-cost solution"
+ },
+ {
+  "label": "l23:ex:average",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.7",
+  "title": "The random walk on the infinite horizon"
+ },
+ {
+  "label": "l23:pro:ordering",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.10",
+  "title": "Ordering of the information patterns"
+ },
+ {
+  "label": "l23:pro:openloop",
+  "chapter": 23,
+  "kind": "proposition",
+  "number": "23.11",
+  "title": "Open-loop and no-control costs"
+ },
+ {
+  "label": "l23:ex:fourcosts",
+  "chapter": 23,
+  "kind": "example",
+  "number": "23.8",
+  "title": "Four controllers for the random walk"
+ },
+ {
+  "label": "l24:ex:scalar",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.1",
+  "title": "A scalar measurement"
+ },
+ {
+  "label": "l24:pro:linmeas",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.1",
+  "title": "Linear measurement moments"
+ },
+ {
+  "label": "l24:lem:errorcov",
+  "chapter": 24,
+  "kind": "lemma",
+  "number": "24.1",
+  "title": "Linear estimator error"
+ },
+ {
+  "label": "l24:thm:mvle",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.1",
+  "title": "Minimum-variance estimator"
+ },
+ {
+  "label": "l24:pro:orthogonality",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.2",
+  "title": "Orthogonality principle"
+ },
+ {
+  "label": "l24:ex:twocomp",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.2",
+  "title": "Two correlated components"
+ },
+ {
+  "label": "l24:thm:linmeas",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.2",
+  "title": "Linear measurement estimator"
+ },
+ {
+  "label": "l24:ex:beacons",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.3",
+  "title": "Navigation from range measurements"
+ },
+ {
+  "label": "l24:pro:information",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.3",
+  "title": "Information form"
+ },
+ {
+  "label": "l24:thm:regls",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.3",
+  "title": "Regularized least squares"
+ },
+ {
+  "label": "l24:cor:ridge",
+  "chapter": 24,
+  "kind": "corollary",
+  "number": "24.1",
+  "title": "Ridge regression"
+ },
+ {
+  "label": "l24:pro:limits",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.4",
+  "title": "Least-squares limits"
+ },
+ {
+  "label": "l24:ex:linefit",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.4",
+  "title": "Fitting a line with a prior"
+ },
+ {
+  "label": "l24:lem:standard",
+  "chapter": 24,
+  "kind": "lemma",
+  "number": "24.2",
+  "title": "Standardization"
+ },
+ {
+  "label": "l24:pro:moments",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.5",
+  "title": "Gaussian moments"
+ },
+ {
+  "label": "l24:ex:plane",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.5",
+  "title": "A Gaussian vector in the plane"
+ },
+ {
+  "label": "l24:pro:ellipsoid",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.6",
+  "title": "Confidence ellipsoids"
+ },
+ {
+  "label": "l24:thm:affine",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.4",
+  "title": "Affine transformations"
+ },
+ {
+  "label": "l24:pro:uncorr",
+  "chapter": 24,
+  "kind": "proposition",
+  "number": "24.7",
+  "title": "Uncorrelated implies independent"
+ },
+ {
+  "label": "l24:thm:condmean",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.5",
+  "title": "Conditional mean"
+ },
+ {
+  "label": "l24:lem:schur",
+  "chapter": 24,
+  "kind": "lemma",
+  "number": "24.3",
+  "title": "Schur complement"
+ },
+ {
+  "label": "l24:lem:conddens",
+  "chapter": 24,
+  "kind": "lemma",
+  "number": "24.4",
+  "title": "Conditioning on an independent error"
+ },
+ {
+  "label": "l24:thm:conditioning",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.6",
+  "title": "Gaussian conditioning"
+ },
+ {
+  "label": "l24:cor:gaussmmse",
+  "chapter": 24,
+  "kind": "corollary",
+  "number": "24.2",
+  "title": "Gaussian MMSE is linear"
+ },
+ {
+  "label": "l24:ex:condplane",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.6",
+  "title": "Conditioning in the plane"
+ },
+ {
+  "label": "l24:ex:nonlinear",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.7",
+  "title": "When linear is not enough"
+ },
+ {
+  "label": "l24:thm:sequential",
+  "chapter": 24,
+  "kind": "theorem",
+  "number": "24.7",
+  "title": "Sequential processing"
+ },
+ {
+  "label": "l24:ex:beaconsseq",
+  "chapter": 24,
+  "kind": "example",
+  "number": "24.8",
+  "title": "The four beacons, one at a time"
+ },
+ {
+  "label": "l25:pro:random",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.1",
+  "title": "Propagation with a random input"
+ },
+ {
+  "label": "l25:cor:uncorrelated",
+  "chapter": 25,
+  "kind": "corollary",
+  "number": "25.1",
+  "title": "Uncorrelated input"
+ },
+ {
+  "label": "l25:ex:steady",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.1",
+  "title": "A second-order system in statistical steady state"
+ },
+ {
+  "label": "l25:pro:properties",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.2",
+  "title": "Properties of the model"
+ },
+ {
+  "label": "l25:pro:moments",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.3",
+  "title": "Mean and covariance of the state"
+ },
+ {
+  "label": "l25:lem:conditioning",
+  "chapter": 25,
+  "kind": "lemma",
+  "number": "25.1",
+  "title": "Conditioning on a nondegenerate vector"
+ },
+ {
+  "label": "l25:pro:batch",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.4",
+  "title": "The batch estimate"
+ },
+ {
+  "label": "l25:thm:measurement",
+  "chapter": 25,
+  "kind": "theorem",
+  "number": "25.1",
+  "title": "Measurement update"
+ },
+ {
+  "label": "l25:cor:measurement",
+  "chapter": 25,
+  "kind": "corollary",
+  "number": "25.2",
+  "title": "Properties of the measurement update"
+ },
+ {
+  "label": "l25:ex:scalarmeas",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.2",
+  "title": "One measurement of a scalar state"
+ },
+ {
+  "label": "l25:pro:time",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.5",
+  "title": "Time update"
+ },
+ {
+  "label": "l25:thm:filter",
+  "chapter": 25,
+  "kind": "theorem",
+  "number": "25.2",
+  "title": "The Kalman filter"
+ },
+ {
+  "label": "l25:ex:scalarkf",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.3",
+  "title": "The filter on a scalar system"
+ },
+ {
+  "label": "l25:pro:riccati",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.6",
+  "title": "Riccati recursion of the filter"
+ },
+ {
+  "label": "l25:lem:joseph",
+  "chapter": 25,
+  "kind": "lemma",
+  "number": "25.2",
+  "title": "Joseph form and the optimal gain"
+ },
+ {
+  "label": "l25:ex:cv",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.4",
+  "title": "Tracking position and velocity"
+ },
+ {
+  "label": "l25:pro:observer",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.7",
+  "title": "The Kalman filter as an observer"
+ },
+ {
+  "label": "l25:pro:innovations",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.8",
+  "title": "The innovations are white"
+ },
+ {
+  "label": "l25:thm:steady",
+  "chapter": 25,
+  "kind": "theorem",
+  "number": "25.3",
+  "title": "Convergence of the filter Riccati recursion"
+ },
+ {
+  "label": "l25:pro:ssfilter",
+  "chapter": 25,
+  "kind": "proposition",
+  "number": "25.9",
+  "title": "The steady-state filter"
+ },
+ {
+  "label": "l25:ex:randomwalk",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.5",
+  "title": "The steady-state filter for a random walk"
+ },
+ {
+  "label": "l25:ex:cvsteady",
+  "chapter": 25,
+  "kind": "example",
+  "number": "25.6",
+  "title": "Steady state of the tracking filter"
+ },
+ {
+  "label": "l26:lem:feedback",
+  "chapter": 26,
+  "kind": "lemma",
+  "number": "26.1",
+  "title": "Estimation under feedback"
+ },
+ {
+  "label": "l26:pro:cost",
+  "chapter": 26,
+  "kind": "proposition",
+  "number": "26.1",
+  "title": "Cost in terms of the estimate"
+ },
+ {
+  "label": "l26:pro:estimate",
+  "chapter": 26,
+  "kind": "proposition",
+  "number": "26.2",
+  "title": "Dynamics of the estimate"
+ },
+ {
+  "label": "l26:thm:dp",
+  "chapter": 26,
+  "kind": "theorem",
+  "number": "26.1",
+  "title": "Value function on the estimate"
+ },
+ {
+  "label": "l26:thm:separation",
+  "chapter": 26,
+  "kind": "theorem",
+  "number": "26.2",
+  "title": "Separation principle"
+ },
+ {
+  "label": "l26:ex:scalar",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.1",
+  "title": "LQG control of a random walk"
+ },
+ {
+  "label": "l26:thm:three",
+  "chapter": 26,
+  "kind": "theorem",
+  "number": "26.3",
+  "title": "The three-term cost"
+ },
+ {
+  "label": "l26:ex:scalarcost",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.2",
+  "title": "The random walk, cost by cost"
+ },
+ {
+  "label": "l26:ex:doubleint",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.3",
+  "title": "The cart with a position sensor"
+ },
+ {
+  "label": "l26:pro:perstep",
+  "chapter": 26,
+  "kind": "proposition",
+  "number": "26.3",
+  "title": "Per-step cost in steady state"
+ },
+ {
+  "label": "l26:pro:closedloop",
+  "chapter": 26,
+  "kind": "proposition",
+  "number": "26.4",
+  "title": "The LQG closed loop"
+ },
+ {
+  "label": "l26:thm:average",
+  "chapter": 26,
+  "kind": "theorem",
+  "number": "26.4",
+  "title": "Optimality of the stationary controller"
+ },
+ {
+  "label": "l26:ex:scalarss",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.4",
+  "title": "The random walk in steady state"
+ },
+ {
+  "label": "l26:ex:doubleintss",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.5",
+  "title": "The cart in steady state"
+ },
+ {
+  "label": "l26:pro:placement",
+  "chapter": 26,
+  "kind": "proposition",
+  "number": "26.5",
+  "title": "LQG as an observer-based controller"
+ },
+ {
+  "label": "l26:ex:deadbeat",
+  "chapter": 26,
+  "kind": "example",
+  "number": "26.6",
+  "title": "Deadbeat placement versus LQG"
+ }
+]

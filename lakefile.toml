@@ -1,0 +1,36 @@
+name = "LinearSystems"
+version = "1.0.0"
+keywords = ["math", "control theory", "linear systems"]
+defaultTargets = ["LinearSystems", "LinearSystemsBook", "LinearSystemsTutorial"]
+# Mathlib is designed for the module system; this package does not use `module` headers yet,
+# so Lake's "consider adding `module`" warning is silenced.
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "LinearSystems"
+# The library (see LIBRARY.md). Every module under LinearSystems/ is a build target, not only
+# those the root imports, so tools/ci_axioms.py can check every library theorem.
+globs = ["LinearSystems", "LinearSystems.+"]
+
+[[lean_lib]]
+name = "LinearSystemsBook"
+# The book layer: one file per chapter, every labeled result of the book (see LIBRARY.md).
+globs = ["LinearSystemsBook", "LinearSystemsBook.+"]
+
+[[lean_lib]]
+name = "LinearSystemsTutorial"
+# The getting-started tutorial. It imports the library; nothing in LinearSystems or
+# LinearSystemsBook imports it. Any warning (including `sorry`) fails the build.
+globs = ["LinearSystemsTutorial.+"]
+leanOptions = { warningAsError = true }

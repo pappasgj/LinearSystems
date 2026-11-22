@@ -1,0 +1,23 @@
+name: New result
+description: Propose a theorem or definition for the library.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: The result
+      description: The mathematical statement, and where it comes from (a book, a paper, a course).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the library
+      description: What it is used for, and which existing definitions it builds on.
+    validations:
+      required: true
+  - type: textarea
+    id: lean
+    attributes:
+      label: Lean sketch (optional)
+      description: A draft statement, or a link to a proof.

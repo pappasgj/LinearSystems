@@ -1,0 +1,20 @@
+# API documentation (doc-gen4). Build with, from this directory:
+#   MATHLIB_NO_CACHE_ON_UPDATE=1 lake update doc-gen4   (once, to pin doc-gen4)
+#   lake build LinearSystems:docs LinearSystemsBook:docs
+# The site is written to docbuild/.lake/build/doc. It documents every dependency too (over 1 GB);
+# keep only this project's pages, with dependency links pointing at the official Mathlib docs:
+#   cd .. && python3 tools/trim_docs.py docbuild/.lake/build/doc
+#   python3 tools/trim_docs.py docbuild/.lake/build/doc --check   (every local link resolves)
+name = "docbuild"
+reservoir = false
+version = "0.1.0"
+packagesDir = "../.lake/packages"
+
+[[require]]
+scope = "leanprover"
+name = "doc-gen4"
+rev = "v4.36.0"
+
+[[require]]
+name = "LinearSystems"
+path = "../"

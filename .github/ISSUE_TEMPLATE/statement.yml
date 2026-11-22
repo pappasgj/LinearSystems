@@ -1,0 +1,32 @@
+name: Statement looks wrong
+description: A Lean statement does not say what the book's result says.
+labels: ["statement"]
+body:
+  - type: input
+    id: label
+    attributes:
+      label: Book label
+      description: The label in the declaration's docstring, for example `l13:thm:kalman`.
+    validations:
+      required: true
+  - type: input
+    id: decl
+    attributes:
+      label: Lean declaration
+      description: Its full name and file, for example `LinearSystemsBook.Ch13.kalman_rank` in `LinearSystemsBook/Ch13.lean`.
+    validations:
+      required: true
+  - type: textarea
+    id: book
+    attributes:
+      label: What the book says
+      description: The result as printed (number and page help).
+    validations:
+      required: true
+  - type: textarea
+    id: lean
+    attributes:
+      label: What the Lean statement says instead
+      description: The hypothesis, quantifier or conclusion that differs, and why.
+    validations:
+      required: true

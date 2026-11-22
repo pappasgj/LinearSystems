@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      # Builds the default targets: LinearSystems, LinearSystemsBook, LinearSystemsTutorial.
+      - uses: leanprover/lean-action@v1
+      # Every theorem of the library and of the book layer must use only the standard axioms
+      # propext, Classical.choice and Quot.sound.
+      - name: Axiom gate
+        run: python3 tools/ci_axioms.py --json .lake/axioms.json
+      # STATUS.md and LIBRARY-STATUS.md are generated from the axiom results; the committed
+      # copies must match.
+      - name: Status files up to date
+        run: |
+          python3 tools/status.py --axioms .lake/axioms.json
+          python3 tools/library_status.py --axioms .lake/axioms.json
+          git diff --exit-code STATUS.md LIBRARY-STATUS.md
