@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use LinearSystems, please cite it as below, together with the book."
+message: "The theory in this repository is now part of ControlLib. Please cite ControlLib, together with the book."
 type: software
 title: "LinearSystems: A Lean 4 Library for Linear Systems Theory"
 version: 1.0.0
@@ -7,7 +7,6 @@ date-released: 2026-12-07
 license: Apache-2.0
 repository-code: "https://github.com/pappasgj/LinearSystems"
 url: "https://www.georgejpappas.org/book/"
-# doi: 10.5281/zenodo.XXXXXXX   (add after the Zenodo release)
 authors:
   - family-names: Pappas
     given-names: George J.
@@ -16,14 +15,18 @@ authors:
     orcid: "https://orcid.org/0000-0001-9081-0637"
 preferred-citation:
   type: software
-  title: "LinearSystems: A Lean 4 Library for Linear Systems Theory"
+  title: "ControlLib: A Formal Library for Control Theory in Lean 4"
   version: 1.0.0
   year: 2026
-  url: "https://github.com/pappasgj/LinearSystems"
+  url: "https://github.com/AnandGokhale/ControlLib"
   authors:
+    - family-names: Gokhale
+      given-names: Anand
     - family-names: Pappas
       given-names: George J.
       orcid: "https://orcid.org/0000-0001-9081-0637"
+    - family-names: Bullo
+      given-names: Francesco
 keywords:
   - Lean 4
   - Mathlib
