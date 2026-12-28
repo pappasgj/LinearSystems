@@ -8,15 +8,23 @@
 <!-- DOI badge: add on release, e.g. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
 > [!NOTE]
-> **The theory in this library is now part of [ControlLib](https://github.com/AnandGokhale/ControlLib/tree/v1.0)**,
+> **The theory in this library is now part of [ControlLib](https://anandgokhale.github.io/ControlLib/)**,
 > an open Lean library for control theory by Anand Gokhale, George J. Pappas and Francesco Bullo. It was
 > incorporated in ControlLib 1.0 with some adaptations, so names and some definitions differ.
 > **For new work, please build on ControlLib.**
 >
+> **ControlLib:** [website](https://anandgokhale.github.io/ControlLib/) ·
+> [blueprint](https://anandgokhale.github.io/ControlLib/blueprint/) ·
+> [source code, version 1.0](https://github.com/AnandGokhale/ControlLib/tree/v1.0) ·
+> [how to use it](https://georgejpappas.org/book/#/lean)
+>
+> **The book:** [book page](https://georgejpappas.org/book/) ·
+> [overview of the book in Lean](https://georgejpappas.org/book/#/overview) ·
+> [all results, side by side with their Lean code](https://georgejpappas.org/book/#/library)
+>
 > This repository is the original formalization of the book, and the home of its 303 worked examples, which
-> are not in ControlLib. At [georgejpappas.org/book](https://georgejpappas.org/book/#/overview), the book is
-> shown side by side with ControlLib's code for the definitions and results, and with the code here for the
-> examples.
+> are not in ControlLib. The book pages above show ControlLib's code for the definitions and results, and the
+> code here for the examples.
 
 LinearSystems formalizes state-space theory for control in [Lean 4](https://lean-lang.org), on top of
 [Mathlib](https://github.com/leanprover-community/mathlib4): state-space models and their responses,
